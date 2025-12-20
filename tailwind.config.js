@@ -42,6 +42,5 @@ module.exports = {
     require('@tailwindcss/forms'),
     require('@tailwindcss/typography'),
     require('@tailwindcss/aspect-ratio'),
-    require('@tailwindcss/backdrop-filter'), // Add this plugin
   ],
 };
