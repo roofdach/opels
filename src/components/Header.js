@@ -6,7 +6,6 @@ import Text from "@/components/Text";
 import Image from "next/image";
 import exampleImage from "../source/logo.png";
 import burgerMenuIcon from "../source/Hamburger_icon_white.svg";
-import discordIcon from "../source/discord-white-seeklogo-3.svg";
 import Link from "next/link";
 import { Drawer, DrawerTrigger, DrawerContent, DrawerClose, DrawerTitle } from "./Drawer";
 import logo from "../source/logo.png";
@@ -28,15 +27,15 @@ const Header = ({ home = false, purchase = false, discord = false }) => {
     <>
       <header className="bg-[hsl(0,0%,0%,0.4)] backdrop-blur-md p-4 text-white sticky top-0 h-14 left-0 w-full flex justify-center z-50 shadow-xl transition-colors duration-300">
         <div className="flex items-center w-full">
-          <div className="flex-grow hover:opacity-85 transition-opacity duration-300" style={{ marginLeft: 'clamp(2rem, 6vw + 1rem, 24rem)' }}>
+          <div className="grow hover:opacity-85 transition-opacity duration-300" style={{ marginLeft: 'clamp(2rem, 6vw + 1rem, 24rem)' }}>
             <Link href="/">
               <Image
-                className="absolute top-[14px]"
-                src={exampleImage}
-                alt="Opal"
-                width={75}
+                className="absolute top-[8px]"
+                src={logo}
+                alt="Echo"
+                width={40}
                 height={40}
-                style={{ height: "auto" }}
+                style={{ height: "auto", borderRadius: "6px" }}
               />
             </Link>
           </div>
@@ -55,7 +54,7 @@ const Header = ({ home = false, purchase = false, discord = false }) => {
                 />
               </button>
             </DrawerTrigger>
-            <DrawerContent className="sm:hidden !bg-[#0B0B0D] pt-0 pb-4">
+            <DrawerContent className="sm:hidden bg-[#0B0B0D]! pt-0 pb-4">
               <DrawerTitle className="sr-only">Mobile Navigation</DrawerTitle>
               <div className="mx-auto mt-4 h-2 w-[100px] rounded-full bg-zinc-800"></div>
               <div className="grid gap-1.5 p-4 text-center sm:text-left">
@@ -97,7 +96,7 @@ const Header = ({ home = false, purchase = false, discord = false }) => {
                     </svg>
                   </Link>
                   <Link
-                    href="https://discord.gg/cosmicalts"
+                    href="https://discord.gg/echocc"
                     target="_blank"
                     className="flex font-sans items-center justify-between bg-zinc-900 px-3 py-2 text-sm text-white transition-colors first:rounded-t-lg last:rounded-b-lg hover:bg-zinc-800"
                   >
@@ -108,13 +107,6 @@ const Header = ({ home = false, purchase = false, discord = false }) => {
                     </svg>
                   </Link>
                 </div>
-                <Link
-                  href="/dashboard"
-                  target="_blank"
-                  className="bg-blue-600 text-white font-sans hover:bg-blue-500 h-8 px-4 rounded-lg w-full mt-4 transition-colors flex items-center justify-center"
-                >
-                  Dashboard
-                </Link>
               </div>
             </DrawerContent>
           </Drawer>
@@ -127,7 +119,7 @@ const Header = ({ home = false, purchase = false, discord = false }) => {
               href="/"
               scroll={false}
               onClick={handleScroll}
-              className={`p-[1px] px-1.5 rounded-lg transition-all duration-200 ${
+              className={`p-px px-1.5 rounded-lg transition-all duration-200 ${
                 home
                   ? "bg-gray-500/20 shadow-[0_1px_1px_rgba(0,0,0,0.06)] border-t-[0.5px] border-white/10 "
                   : "hover:bg-gray-500/20"
@@ -139,7 +131,7 @@ const Header = ({ home = false, purchase = false, discord = false }) => {
             </Link>
             <Link
               href="/purchase"
-              className={`p-[1px] px-1.5 rounded-lg transition-all duration-200 ${
+              className={`p-px px-1.5 rounded-lg transition-all duration-200 ${
                 purchase
                   ? "bg-gray-500/20 shadow-[0_1px_1px_rgba(0,0,0,0.06)] border-t-[0.5px] border-white/10 "
                   : "hover:bg-gray-500/20"
@@ -150,9 +142,9 @@ const Header = ({ home = false, purchase = false, discord = false }) => {
               </Text>
             </Link>
             <Link
-              href="https://discord.gg/opalclient"
+              href="https://discord.gg/echocc"
               target="_blank"
-              className={`p-[1px] px-1.5 rounded-lg transition-all duration-200 ${
+              className={`p-px px-1.5 rounded-lg transition-all duration-200 ${
                 discord
                   ? "bg-gray-500/20 shadow-[0_1px_1px_rgba(0,0,0,0.06)] border-t-[0.5px] border-white/10"
                   : "hover:bg-gray-500/20"
@@ -164,24 +156,7 @@ const Header = ({ home = false, purchase = false, discord = false }) => {
             </Link>
           </nav>
         </div>
-        <div className="hidden sm:flex top-[14px] sm:absolute" style={{ right: 'clamp(1rem, 4vw + 0.5rem, 8rem)', gap: 'clamp(0.375rem, 1.5vw + 0.25rem, 1.5rem)' }}>
-          <Link href="https://discord.gg/VJnyjEuR" target="_blank" className="p-[0px] bg-gray-800 rounded-full border-2 border-gray-700 hover:cursor-pointer hover:bg-gray-600 transition-all duration-300">
-            <Image
-              src={discordIcon}
-              alt="Discord icon"
-              width={30}
-              height={30}
-              className="p-[6px]"
-            />
-          </Link>
-          <Link
-            href="/dashboard"
-            target="_blank"
-            className="bg-blue-600 font-sans font-normal hidden sm:flex rounded-full hover:bg-blue-500  px-4 transition-all duration-300"
-            >
-            <Text className="text-white font-sans text-sm p-1 pr-2">Dashboard</Text>
-          </Link>
-        </div>
+        
       </header>
     </>
   );
