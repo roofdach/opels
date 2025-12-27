@@ -1,12 +1,12 @@
 "use client";
 
-import * as React from "react";
 import { Drawer as DrawerPrimitive } from "vaul";
 import classNames from "classnames";
 
-function cn(...args) {
-  return classNames(...args);
-}
+/**
+ * Utility function to merge classNames
+ */
+const cn = (...args) => classNames(...args);
 
 function Drawer({ ...props }) {
   return <DrawerPrimitive.Root data-slot="drawer" {...props} />;

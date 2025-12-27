@@ -1,6 +1,9 @@
-import Header from '@/components/Header';
-import Background from '@/components/Background';
+import Header from "@/components/Header";
+import Background from "@/components/Background";
 
+/**
+ * Loading skeleton page component
+ */
 export default function Loading() {
   return (
     <>

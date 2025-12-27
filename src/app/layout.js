@@ -11,6 +11,12 @@ const geistMono = localFont({
   variable: "--font-geist-mono",
 });
 
+export const metadata = {
+  title: "Opal",
+  description: "Modern web application",
+  viewport: "width=device-width, initial-scale=1",
+};
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en" data-scroll-behavior="smooth">
