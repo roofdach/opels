@@ -13,7 +13,7 @@ export default function Home() {
       <div className="flex min-h-screen flex-col items-center justify-center p-24">
         <Test>
           <Text className="text-lg font-semibold text-white">
-            component this is a test.
+            component this is a test. e
           </Text>
         </Test>
       </div>
