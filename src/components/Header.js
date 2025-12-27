@@ -3,11 +3,10 @@
 import { usePathname, useRouter } from "next/navigation";
 import Text from "@/components/Text";
 import Image from "next/image";
-import exampleImage from "../source/logo.png";
 import burgerMenuIcon from "../source/Hamburger_icon_white.svg";
 import discordIcon from "../source/discord-white-seeklogo-3.svg";
 import Link from "next/link";
-import logo from "../source/logo.png";
+import logo from "../source/logo.svg";
 import { Drawer, DrawerTrigger, DrawerContent, DrawerTitle } from "./Drawer";
 
 /**
@@ -63,10 +62,10 @@ const Header = ({ home = false, purchase = false, discord = false }) => {
           <div className="grow hover:opacity-85 transition-opacity duration-300" style={{ marginLeft: 'clamp(2rem, 6vw + 1rem, 24rem)' }}>
             <Link href="/" aria-label="Opal Home">
               <Image
-                className="absolute top-3.5"
-                src={exampleImage}
+                className="absolute top-2.5"
+                src={logo}
                 alt="Opal logo"
-                width={75}
+                width={35}
                 height={40}
               />
             </Link>
